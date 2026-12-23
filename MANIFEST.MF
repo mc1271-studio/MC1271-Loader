@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Premain-Class: org.mc1271.loader.Loader
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false
+Implementation-Title: MC1271 Loader
+Implementation-Version: 1.1.0
+
